@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "scripts": [
+    {
+      "topic_title": "期末周的大学生，复习全靠玄学",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "期末周",
+        "大学生活",
+        "期末复习"
+      ],
+      "title": "期末周的大学生，复习全靠玄学",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "复习进度0% / 锦鲤进度100%",
+      "caption": "期末周复习进度0%、转发锦鲤进度100%，说的是不是你？评论区说说你复习到哪了。",
+      "hashtags": [
+        "#校园日常",
+        "#期末周",
+        "#大学生活",
+        "#期末复习"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "桌面摊开的书，手机计时器显示“已学习 00:03”，主角盯着书发呆。",
+          "line": "旁白：“期末周，我的复习进度0%，转发锦鲤进度100%。”",
+          "on_screen_text": "复习玄学",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角把书翻到第一页，拍照发朋友圈“开始复习”。",
+          "line": "",
+          "on_screen_text": "学习第一步，让全世界知道我要学习",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "桌上摆零食、笔、锦鲤壁纸、孔子表情包，主角双手合十。",
+          "line": "旁白：“第二步，把知识吸进来。”",
+          "on_screen_text": "玄学阵法",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角趴桌睡着，手机还在播放“期末复习重点”。",
+          "line": "",
+          "on_screen_text": "知识通过空气传播",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机震动，班级群消息“老师划重点了”，主角弹起。",
+          "line": "",
+          "on_screen_text": "重点来了！",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "点开消息，发现是别人转的去年锦鲤图。",
+          "line": "主角沉默。",
+          "on_screen_text": "……",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角拿笔在手上写“不挂”，对镜头举拳头。",
+          "line": "旁白：“玄学也是学。”",
+          "on_screen_text": "不挂科护体",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "对镜头举笔，定格。",
+          "line": "",
+          "on_screen_text": "你期末周复习到哪了？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：共鸣、自嘲、搞笑。拍摄/剪辑要点：手机固定在桌面拍书和手；班级群消息提前截图；用计时器、闹钟做道具；睡着的镜头用定时拍摄，快剪出“时间流逝”。"
+    },
+    {
+      "topic_title": "抢课那天，我和全校同学只差一个路由器",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "抢课",
+        "大学生活",
+        "选课系统"
+      ],
+      "title": "抢课那天，我和全校同学只差一个路由器",
+      "status": "草稿",
+      "duration_sec": 40,
+      "cover_text": "选课系统崩了 / 我的大学也崩了",
+      "caption": "抢课系统一崩，计划全乱，最后我选了——不选。你抢到过最离谱的课或老师是什么？评论区聊聊。",
+      "hashtags": [
+        "#校园日常",
+        "#抢课",
+        "#大学生活",
+        "#选课系统"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机录屏：选课倒计时“00:01”，主角握着手机蹲在路由器旁。",
+          "line": "旁白：“抢课那天，我提前十分钟守在了路由器旁边。”",
+          "on_screen_text": "选课人",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "倒计时归零，疯狂点击“选课”，页面转圈。",
+          "line": "",
+          "on_screen_text": "加载中……",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "页面显示“系统繁忙”，主角面无表情。",
+          "line": "旁白：“我以为是网速问题，后来发现是命。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机群消息截图：“xx课已满”“xx课已满”一条条弹出。",
+          "line": "",
+          "on_screen_text": "已满、已满、已满",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角找到一门还有名额的冷门课，嘴角上扬。",
+          "line": "",
+          "on_screen_text": "捡漏？",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "点击“选课成功”，手机弹出“与必修课冲突”，笑容消失。",
+          "line": "",
+          "on_screen_text": "……",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角躺倒，对镜头比了个“6”。",
+          "line": "旁白：“最后我选了——不选。”",
+          "on_screen_text": "你抢到过最离谱的课/老师？",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        }
+      ],
+      "notes": "类型：吐槽、共鸣。拍摄/剪辑要点：全程手机录屏加自拍反应；群消息用截图；转圈画面停留两秒再切“崩溃”；不需要第二人，选课页面可用真实系统或演示页面。"
+    },
+    {
+      "topic_title": "图书馆的座位，是怎么被我坐成“包间”的",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "图书馆",
+        "大学生活",
+        "图书馆占座"
+      ],
+      "title": "图书馆的座位，是怎么被我坐成“包间”的",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "一支笔一本书 / 我拥有了包间",
+      "caption": "本想占个座好好学习，结果把图书馆坐成了包间。你在图书馆最多能学多久？评论区报个时间。",
+      "hashtags": [
+        "#校园日常",
+        "#图书馆",
+        "#大学生活",
+        "#图书馆占座"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "图书馆桌面：主角依次放下书、笔、外套、水杯。",
+          "line": "旁白：“在图书馆，我用一本书、一支笔、一件外套，拥有了一个包间。”",
+          "on_screen_text": "占座大师",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "外套搭椅背、水杯放中央、纸巾摆好。",
+          "line": "",
+          "on_screen_text": "软装完成",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角坐下翻开书，看两行就掏出手机。",
+          "line": "旁白：“学习五分钟，奖励自己刷半小时手机。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角刷手机入迷，镜头慢慢拉远。",
+          "line": "",
+          "on_screen_text": "已经过去一小时",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角趴桌睡着，窗外天色变暗。",
+          "line": "",
+          "on_screen_text": "天黑了",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "闭馆音乐响起，主角惊醒。",
+          "line": "旁白：“闭馆音乐，是我今天听到的唯一知识点。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "书还在第一页，上面有口水印。",
+          "line": "",
+          "on_screen_text": "书：我承受了太多",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角收拾东西，对镜头尴尬笑。",
+          "line": "",
+          "on_screen_text": "你在图书馆最多能学多久？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：搞笑、自嘲。拍摄/剪辑要点：选图书馆角落或靠窗，固定机位，不拍其他同学正脸；用“光线变暗”或时间字幕做转场；外套、水杯、纸巾都是道具。"
+    },
+    {
+      "topic_title": "快递站找件，像在参加一场没有地图的寻宝",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "快递站",
+        "大学生活",
+        "取快递"
+      ],
+      "title": "快递站找件，像在参加一场没有地图的寻宝",
+      "status": "草稿",
+      "duration_sec": 40,
+      "cover_text": "取件码3-2-1008 / 我找了20分钟",
+      "caption": "取件码3-2-1008，找了二十分钟，结果快递一直在手里。你在快递站闹过什么笑话？评论区说说。",
+      "hashtags": [
+        "#校园日常",
+        "#快递站",
+        "#大学生活",
+        "#取快递"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机屏幕：取件码“3-2-1008”；主角站在快递架前。",
+          "line": "旁白：“取件码3-2-1008，我在快递站找了二十分钟。”",
+          "on_screen_text": "寻宝开始",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "POV扫过一排货架，主角自言自语“3-2……3-2……”",
+          "line": "",
+          "on_screen_text": "3-2在哪？",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "翻箱子，看名字“不是”，放回去。",
+          "line": "",
+          "on_screen_text": "不是这个",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "蹲下看底层、踮脚看顶层。",
+          "line": "旁白：“找快递的我，像一个没有地图的寻宝猎人。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "工作人员画外音：“你取件码多少？”主角报码，画外音：“在你手里。”",
+          "line": "",
+          "on_screen_text": "？",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角低头，发现左手一直拎着那个快递。",
+          "line": "",
+          "on_screen_text": "……",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角对镜头尴尬笑。",
+          "line": "旁白：“有时候，快递离你只有一个低头的距离。”",
+          "on_screen_text": "你在快递站闹过什么笑话？",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        }
+      ],
+      "notes": "类型：吐槽、搞笑。拍摄/剪辑要点：只拍自己的手、脚、快递架，避免拍别人正脸；工作人员台词用画外音；固定机位加第一视角；结尾自拍。"
+    },
+    {
+      "topic_title": "体测1000米，我的腿有自己的想法",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "体测",
+        "大学生活",
+        "1000米"
+      ],
+      "title": "体测1000米，我的腿有自己的想法",
+      "status": "草稿",
+      "duration_sec": 50,
+      "cover_text": "体测前：我能行 / 体测后：我是谁",
+      "caption": "体测1000米前信心满满，跑完只想躺平。你体测跑了多少？评论区来比一比。",
+      "hashtags": [
+        "#校园日常",
+        "#体测",
+        "#大学生活",
+        "#1000米"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "操场起跑线，主角自拍。",
+          "line": "主角：“体测1000米，目标4分钟。”",
+          "on_screen_text": "体测前",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角自信起跑。",
+          "line": "旁白：“第一圈，我还能思考人生。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "第二圈开始喘，镜头晃动。",
+          "line": "",
+          "on_screen_text": "第二圈，腿开始有自己的想法",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角扶膝盖走。",
+          "line": "旁白：“走两步，应该不算犯规吧？”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "最后100米，表情失控。",
+          "line": "",
+          "on_screen_text": "冲刺（表情包版）",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "冲过终点瘫坐，手机显示“5'30''”。",
+          "line": "主角：“多少？”",
+          "on_screen_text": "5'30''",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：体育老师画外音“还差10秒及格，下周补测”。",
+          "line": "主角哀嚎。",
+          "on_screen_text": "补测见",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角躺在草地上看天。",
+          "line": "旁白：“体测教会我：坚持不一定及格，但一定能躺得很平。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        },
+        {
+          "seq": 9,
+          "scene": "",
+          "shot_size": "",
+          "visual": "对镜头比耶。",
+          "line": "",
+          "on_screen_text": "你体测跑了多少？",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "45-50s"
+        }
+      ],
+      "notes": "类型：搞笑、共鸣。拍摄/剪辑要点：操场角落自拍，跑步镜头注意安全；成绩用手机计时器或截图；老师台词用画外音；全程只需自己一部手机。"
+    },
+    {
+      "topic_title": "室友群里的99+，没有一条是在说正事",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "室友",
+        "宿舍群聊",
+        "大学生活"
+      ],
+      "title": "室友群里的99+，没有一条是在说正事",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "相亲相爱一家人 / 全是“谁拿了我的外卖”",
+      "caption": "室友群99+，点开没有一条正事。你们宿舍群最常出现哪句话？评论区对暗号。",
+      "hashtags": [
+        "#校园日常",
+        "#室友",
+        "#宿舍群聊",
+        "#大学生活"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机群聊界面，群名“相亲相爱一家人（4）”，消息99+；主角躺床上。",
+          "line": "旁白：“我们室友群99+，没有一条是在说正事。”",
+          "on_screen_text": "群聊实录",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "群消息截图“谁拿了我的外卖？”；主角坐起。",
+          "line": "",
+          "on_screen_text": "第一条：外卖失踪案",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "群消息“谁把空调关了？”“谁看见我校园卡了？”主角一条条翻。",
+          "line": "",
+          "on_screen_text": "第二、三条：失物招领",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "群消息“帮我带个饭，谢谢爸爸”；主角翻白眼。",
+          "line": "",
+          "on_screen_text": "第四条：认爹现场",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角打字“我不在宿舍”；群里秒回“那你帮我带个快递”。",
+          "line": "主角无语。",
+          "on_screen_text": "……",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "群消息“谁有充电线？急！”；主角回“我床上有”；对方“帮我拿一下”。",
+          "line": "",
+          "on_screen_text": "我是室友，不是跑腿",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角把手机一扣翻身；消息又响，主角秒回“来了来了”。",
+          "line": "旁白：“嘴上说不管，身体很诚实。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "对镜头无奈笑。",
+          "line": "",
+          "on_screen_text": "你们宿舍群最常出现哪句话？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：吐槽、共鸣。拍摄/剪辑要点：群聊用手机录屏或截图，不需要真室友回复；消息弹窗后期叠加；宿舍自拍；用“叮咚”音效做节奏。"
+    },
+    {
+      "topic_title": "军训前冷白皮，军训后兵马俑",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "军训",
+        "大学生活",
+        "军训防晒"
+      ],
+      "title": "军训前冷白皮，军训后兵马俑",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "军训前：冷白皮 / 军训后：兵马俑色号",
+      "caption": "军训前冷白皮，军训后兵马俑色号。你军训黑了几度？评论区晒晒你的色号。",
+      "hashtags": [
+        "#校园日常",
+        "#军训",
+        "#大学生活",
+        "#军训防晒"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "镜子前，主角穿军训服，脸涂防晒涂得发白。",
+          "line": "主角：“军训前，我以为防晒涂得越白越有用。”",
+          "on_screen_text": "冷白皮？",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "操场边自拍，太阳很大，主角站军姿。",
+          "line": "旁白：“第一天：我能坚持。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "汗流下来，在脸上冲出一道白印。",
+          "line": "",
+          "on_screen_text": "防晒面罩（物理）",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "晚上回宿舍，对比脸、脖子、手臂色差。",
+          "line": "",
+          "on_screen_text": "分层了",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角敷面膜，揭下来还是黑。",
+          "line": "旁白：“面膜：我尽力了。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "妈妈视频画外音“你咋黑成这样？”主角“妈，这是我的勋章。”",
+          "line": "",
+          "on_screen_text": "妈妈的沉默",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：教官画外音“明天加练”；主角瘫倒。",
+          "line": "",
+          "on_screen_text": "……",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角对镜头笑，露出白牙。",
+          "line": "",
+          "on_screen_text": "军训你黑了几度？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：搞笑、反差。拍摄/剪辑要点：镜子自拍或前置；操场选角落，不拍其他人正脸；妈妈、教官台词用画外音；色差对比在同一光线下拍。"
+    },
+    {
+      "topic_title": "毕业典礼那天，我把自拍杆用成了全班合影",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "毕业季",
+        "毕业照",
+        "大学生活"
+      ],
+      "title": "毕业典礼那天，我把自拍杆用成了全班合影",
+      "status": "草稿",
+      "duration_sec": 55,
+      "cover_text": "一个人的毕业照 / 也要好好告别",
+      "caption": "一个人的毕业照，也要好好告别；原来我并不是一个人。毕业那天你最想和谁拍一张照？",
+      "hashtags": [
+        "#校园日常",
+        "#毕业季",
+        "#毕业照",
+        "#大学生活"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角穿学士服站在校门口，举着自拍杆。",
+          "line": "旁白：“拍毕业照那天，我的自拍杆比我的人缘好。”",
+          "on_screen_text": "毕业季",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "自拍杆举高，镜头里只有自己，主角笑。",
+          "line": "",
+          "on_screen_text": "第一张：我和校门",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "空教室摆好椅子，手机定时自拍，主角跑进画面。",
+          "line": "",
+          "on_screen_text": "第二张：我和教室",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机相册快速翻过：全是自拍、风景、食堂。",
+          "line": "旁白：“我的大学毕业照，主角只有我一个。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角坐在操场看台，看远处热闹的人群。",
+          "line": "",
+          "on_screen_text": "他们好热闹",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "相册翻到四年前入学照，主角对比。",
+          "line": "旁白：“四年前，我也是一个人来的。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：手机弹出室友群消息“我们在校门口，快来拍合照！”主角愣住，笑着跑向镜头。",
+          "line": "",
+          "on_screen_text": "原来不是一个人",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角整理学士帽，深呼吸。",
+          "line": "旁白：“毕业快乐。一个人也快乐，有你们也快乐。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "40-48s"
+        },
+        {
+          "seq": 9,
+          "scene": "",
+          "shot_size": "",
+          "visual": "定时自拍：主角把学士帽抛向天空，慢动作。",
+          "line": "",
+          "on_screen_text": "毕业那天，你最想和谁拍一张照？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "48-55s"
+        }
+      ],
+      "notes": "类型：温情、共鸣。拍摄/剪辑要点：学士服、自拍杆、定时器；空教室和校门选人少时段；群消息提前截图；抛帽用慢动作；避免拍到路人正脸。"
+    },
+    {
+      "topic_title": "小组作业里，只有我一个人在干活",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园日常",
+        "小组作业",
+        "大学生活",
+        "大学小组作业"
+      ],
+      "title": "小组作业里，只有我一个人在干活",
+      "status": "草稿",
+      "duration_sec": 50,
+      "cover_text": "小组作业 / 我的个人作业",
+      "caption": "小组作业4个人，干活的只有我一个，最后还得体面地说“我们一起做的”。你遇到过什么奇葩事？评论区说说。",
+      "hashtags": [
+        "#校园日常",
+        "#小组作业",
+        "#大学生活",
+        "#大学小组作业"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机群聊“小组作业4人组”，主角发“我们分一下工吧”，无人回复。",
+          "line": "旁白：“小组作业，4个人，最后干活的只有我一个。”",
+          "on_screen_text": "小组作业现状",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角在电脑前做PPT，时间显示23:47。",
+          "line": "",
+          "on_screen_text": "23:47 建文档",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "群里发“大家确认一下分工”，回复“收到”“辛苦了”“都行”。",
+          "line": "",
+          "on_screen_text": "收到=不做",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角改格式、找资料、做封面，快剪。",
+          "line": "",
+          "on_screen_text": "一个人=一个组",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角把最终版发群里“还有要改的吗？”，群里秒回“没有，辛苦了！”",
+          "line": "",
+          "on_screen_text": "秒回",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：老师群里问“这次小组作业谁做的？”主角刚想打字，群里齐刷刷“我们一起做的”。",
+          "line": "主角表情凝固。",
+          "on_screen_text": "？",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角深吸一口气，在群里发“对，我们一起做的（微笑）”。",
+          "line": "",
+          "on_screen_text": "体面人",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角合上电脑，对镜头。",
+          "line": "旁白：“小组作业教会我：一个人，也可以是一个团队。”",
+          "on_screen_text": "你小组作业遇到过什么奇葩事？",
+          "props": "",
+          "duration_sec": 10,
+          "notes": "40-50s"
+        }
+      ],
+      "notes": "类型：吐槽、共鸣。拍摄/剪辑要点：电脑或手机录屏加自拍；群聊截图提前做；电脑屏幕用手机拍；快剪“一个人=一个组”；无需他人。"
+    },
+    {
+      "topic_title": "他记不住纪念日，却记得我奶茶几分糖",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣日常",
+        "恋爱细节",
+        "奶茶",
+        "纪念日"
+      ],
+      "title": "他记不住纪念日，却记得我奶茶几分糖",
+      "status": "草稿",
+      "duration_sec": 50,
+      "cover_text": "纪念日忘了 / 奶茶几分糖记得",
+      "caption": "纪念日记不住，奶茶几分糖却记得清清楚楚。你对象记得你什么小细节？评论区秀一下。",
+      "hashtags": [
+        "#情侣日常",
+        "#恋爱细节",
+        "#奶茶",
+        "#纪念日"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友举着手机日历问男友：“今天什么日子？”男友一脸茫然。",
+          "line": "",
+          "on_screen_text": "今天什么日子？",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友：“周四？”女友脸垮下来。",
+          "line": "旁白：“他连我们哪天在一起都记不住。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“你根本不在乎我。”男友：“我在乎啊。”",
+          "line": "",
+          "on_screen_text": "死亡提问",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友手机响，是奶茶店电话，他对电话说“少冰三分糖加波霸，对，她只喝这个”。",
+          "line": "女友愣住",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“你怎么记得这个？”男友：“你每次点都说三遍。”",
+          "line": "",
+          "on_screen_text": "记得很清楚",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：男友打开手机备忘录，里面写着“她不吃香菜、奶茶三分糖、生理期第二天、喜欢草莓”，日期栏写“纪念日：待补充”。",
+          "line": "女友笑",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友：“日子我真记不住，但你的事我都记着。”女友：“那今天是什么日子？”男友：“给你买奶茶的日子。”",
+          "line": "",
+          "on_screen_text": "歪理但是甜",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人喝奶茶碰杯。",
+          "line": "",
+          "on_screen_text": "你对象记得你什么小细节？",
+          "props": "",
+          "duration_sec": 10,
+          "notes": "40-50s"
+        }
+      ],
+      "notes": "类型：甜、反转。拍摄/剪辑要点：家里或奶茶店；手机备忘录提前打字；奶茶买两杯做道具；“少冰三分糖”电话用画外音，重点是女友表情反应。"
+    },
+    {
+      "topic_title": "结账时，他把一盒东西偷偷放回了货架",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣日常",
+        "恋爱反转",
+        "超市",
+        "情侣相处"
+      ],
+      "title": "结账时，他把一盒东西偷偷放回了货架",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "他放回了什么？/ 我误会他了",
+      "caption": "结账时他放回一盒东西，我误会他小气，结果他放回的是自己的可乐。你对象做过什么让你误会的事？",
+      "hashtags": [
+        "#情侣日常",
+        "#恋爱反转",
+        "#超市",
+        "#情侣相处"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "超市收银台，女友视角看到男友把一盒东西放回货架。",
+          "line": "",
+          "on_screen_text": "结账时，他把一盒东西放回去了",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友表情变化，心想“他是不是嫌贵？”",
+          "line": "旁白：“我当时就生气了。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "回家路上女友不说话，男友拎着袋子。",
+          "line": "",
+          "on_screen_text": "一路沉默",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "到家，男友打开袋子：全是女友爱吃的草莓、酸奶、零食。",
+          "line": "女友：“那刚才放回去的是什么？”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：男友从兜里掏出一瓶可乐：“我想买可乐，但钱不够了，就放回去了。”",
+          "line": "",
+          "on_screen_text": "他放回的是自己的可乐",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友愣住，男友：“你爱吃的那几样不能少。”",
+          "line": "",
+          "on_screen_text": "……",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友把草莓塞进他嘴里。",
+          "line": "旁白：“原来他不是小气，是把钱花在了我身上。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人一起吃零食。",
+          "line": "",
+          "on_screen_text": "你对象做过什么让你误会的事？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：误会、反转、甜。拍摄/剪辑要点：超市选人少时段，只拍手和货架；收银台镜头用手机偷拍视角；回家后补拍；可乐和草莓是核心道具。"
+    },
+    {
+      "topic_title": "她说“只是一个小快递”，我搬回来一个洗衣机",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣日常",
+        "反转",
+        "礼物",
+        "恋爱日常"
+      ],
+      "title": "她说“只是一个小快递”，我搬回来一个洗衣机",
+      "status": "草稿",
+      "duration_sec": 50,
+      "cover_text": "小快递？/ 我搬了个大的",
+      "caption": "她说只是一个小快递，结果我搬回来一把电竞椅。你收到过最大的“小快递”是什么？评论区比比。",
+      "hashtags": [
+        "#情侣日常",
+        "#反转",
+        "#礼物",
+        "#恋爱日常"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友发微信“帮我拿个快递，很小一个”；男友到驿站，看着一个大箱子。",
+          "line": "",
+          "on_screen_text": "小快递？",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友抱着大箱子艰难走。",
+          "line": "旁白：“她说很小，我差点把腰闪了。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "到家，男友把箱子放地上：“这是什么？”女友笑：“你拆开看看。”",
+          "line": "",
+          "on_screen_text": "拆箱",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友拆开，里面是一把电竞椅（他想要很久的东西），愣住。",
+          "line": "",
+          "on_screen_text": "给我的？",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“你不是天天说腰疼吗？”男友：“所以这是……”女友：“你的礼物。”",
+          "line": "",
+          "on_screen_text": "给男友的",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：男友：“那你为什么说很小？”女友：“我说的是‘很小一个惊喜’，快递很大我也没办法。”",
+          "line": "",
+          "on_screen_text": "文字游戏",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友坐上去试，女友：“舒服吗？”男友：“舒服，就是搬上来时差点离开这个世界。”",
+          "line": "",
+          "on_screen_text": "痛并快乐",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人一起坐下。",
+          "line": "",
+          "on_screen_text": "你收到过最大的“小快递”是什么？",
+          "props": "",
+          "duration_sec": 10,
+          "notes": "40-50s"
+        }
+      ],
+      "notes": "类型：搞笑、反转、甜。拍摄/剪辑要点：驿站只拍箱子和自己；大箱子+电竞椅（可用大件道具替代）做视觉反差；“小快递”微信提前截图；重点是男友从愤怒到感动的表情。"
+    },
+    {
+      "topic_title": "让男朋友拍照，他把我1米65拍成了1米25",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣日常",
+        "男朋友拍照",
+        "恋爱日常",
+        "拍照技术"
+      ],
+      "title": "让男朋友拍照，他把我1米65拍成了1米25",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "他的镜头里 / 我只有1米2",
+      "caption": "他把我1米65拍成1米25，却拍了100张挑出最像我的那张。你对象拍照技术怎么样？评论区晒图。",
+      "hashtags": [
+        "#情侣日常",
+        "#男朋友拍照",
+        "#恋爱日常",
+        "#拍照技术"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友摆好姿势，男友拿手机蹲下，快门声。",
+          "line": "",
+          "on_screen_text": "让男朋友拍照",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友看照片，屏幕里自己腿短、角度死亡。",
+          "line": "",
+          "on_screen_text": "1米65 → 1米25",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“你蹲着拍干嘛？”男友：“显腿长啊。”",
+          "line": "",
+          "on_screen_text": "显腿短吧",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "连续三张死亡角度：双下巴、翻白眼、模糊，快剪。",
+          "line": "",
+          "on_screen_text": "三连击",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友要发火，男友：“等等，我还有一张。”",
+          "line": "",
+          "on_screen_text": "？",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：手机里一张抓拍，女友低头笑得很自然；男友：“这张好看吗？”",
+          "line": "",
+          "on_screen_text": "这张可以",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友：“我拍了100张，就这张最像你。”女友：“那你不早说？”",
+          "line": "",
+          "on_screen_text": "笨拙的摄影师",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人一起看照片。",
+          "line": "",
+          "on_screen_text": "你对象拍照技术怎么样？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：吐槽、搞笑、甜。拍摄/剪辑要点：一部手机就能拍，另一部手机展示照片；死亡角度可用夸张低机位；抓拍照片提前拍好；重点是“吐槽→反转”的节奏。"
+    },
+    {
+      "topic_title": "女朋友问“游戏重要还是我重要”，我答“都重要”",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣日常",
+        "送命题",
+        "游戏",
+        "情侣游戏"
+      ],
+      "title": "女朋友问“游戏重要还是我重要”，我答“都重要”",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "送命题 / 我失去了两样",
+      "caption": "游戏重要还是我重要？他答都重要，结果掏出了第二个手柄。你被问过这道送命题吗？",
+      "hashtags": [
+        "#情侣日常",
+        "#送命题",
+        "#游戏",
+        "#情侣游戏"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友打游戏，女友站旁边：“游戏重要还是我重要？”男友头也不抬：“都重要。”",
+          "line": "",
+          "on_screen_text": "送命题",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友微笑，男友意识到不对。",
+          "line": "",
+          "on_screen_text": "空气突然安静",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“那你跟游戏过吧。”转身走；男友：“等等！”",
+          "line": "",
+          "on_screen_text": "追妻",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友追上去，旁白：“我以为我要失去她了，结果——”",
+          "line": "",
+          "on_screen_text": "反转预警",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：女友拿起另一个手柄：“坐下，带我打一局。”男友愣住。",
+          "line": "",
+          "on_screen_text": "？",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“我要是赢了，你以后游戏里只能给我一个人打辅助。”",
+          "line": "",
+          "on_screen_text": "哦～",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人并排打游戏，男友被女友菜到捂脸。",
+          "line": "",
+          "on_screen_text": "菜但可爱",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人对镜头笑。",
+          "line": "",
+          "on_screen_text": "你被问过这道送命题吗？",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "40-45s"
+        }
+      ],
+      "notes": "类型：搞笑、反转、甜。拍摄/剪辑要点：客厅或宿舍，两个手柄（或手机）；对话自然，不要背台词感；反转点给女友一个拿手柄的特写；结尾两人同框。"
+    },
+    {
+      "topic_title": "异地恋见面，他打开行李箱，我看到了半个我家",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣日常",
+        "异地恋",
+        "恋爱细节",
+        "见面"
+      ],
+      "title": "异地恋见面，他打开行李箱，我看到了半个我家",
+      "status": "草稿",
+      "duration_sec": 55,
+      "cover_text": "他来了 / 带来了我家",
+      "caption": "异地恋见面，他打开行李箱，我看到了半个我家。他/她给你带过什么？评论区暖暖。",
+      "hashtags": [
+        "#情侣日常",
+        "#异地恋",
+        "#恋爱细节",
+        "#见面"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "车站或校门口，男友拉着行李箱走来，女友迎上去。",
+          "line": "",
+          "on_screen_text": "异地恋见面",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友打开行李箱，里面是她爱吃的零食、酸奶、枕头、妈妈做的酱。",
+          "line": "",
+          "on_screen_text": "半个我家",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友：“你怎么带这么多？”男友：“你说想家里的味道，我就都带了。”",
+          "line": "",
+          "on_screen_text": "随口一说",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "闪回：上周视频，女友说“想吃我妈做的酱”，男友在备忘录记下。",
+          "line": "",
+          "on_screen_text": "他记住了",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "男友从箱子最里面掏出一个小盒子，女友：“这是什么？”男友：“你上次说想要的那个。”",
+          "line": "",
+          "on_screen_text": "提过一次",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "女友打开，是她提过一次的小东西，笑：“这个你也记得？”",
+          "line": "",
+          "on_screen_text": "被记得的感觉",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：女友：“那你自己的东西呢？”男友：“衣服两件就够了，你的东西重要。”",
+          "line": "",
+          "on_screen_text": "行李箱七成是她的",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人把东西摆出来。",
+          "line": "旁白：“异地恋最浪漫的，不是见面，是他把‘你说过’都带来了。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "40-48s"
+        },
+        {
+          "seq": 9,
+          "scene": "",
+          "shot_size": "",
+          "visual": "两人拥抱或碰拳。",
+          "line": "",
+          "on_screen_text": "异地恋见面，他/她给你带过什么？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "48-55s"
+        }
+      ],
+      "notes": "类型：温情、反转。拍摄/剪辑要点：车站/校门口+家里两个场景；行李箱提前装好；闪回用同一手机竖屏；结尾拥抱用定时拍摄；重点是“开箱”的惊喜感和旁白。"
+    },
+    {
+      "topic_title": "合租第一周，我在冰箱上贴了名字；第二周，我的酸奶不见了",
+      "topic_content_type": "其他",
+      "topic_tags": [
+        "合租",
+        "租房日常",
+        "室友",
+        "生活日常"
+      ],
+      "title": "合租第一周，我在冰箱上贴了名字；第二周，我的酸奶不见了",
+      "status": "草稿",
+      "duration_sec": 45,
+      "cover_text": "冰箱里的战争 / 我的酸奶呢",
+      "caption": "合租第一周给冰箱贴名字，第二周酸奶还是不见了，好在最后多了一冰箱条约。你遇到过什么“冰箱刺客”？",
+      "hashtags": [
+        "#合租",
+        "#租房日常",
+        "#室友",
+        "#生活日常"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "冰箱里贴着名字的酸奶、牛奶；主角打开冰箱。",
+          "line": "旁白：“合租第一周，我在冰箱上贴了名字。”",
+          "on_screen_text": "有名字的酸奶",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "第二周，主角打开冰箱，酸奶不见了。",
+          "line": "主角：“我酸奶呢？”",
+          "on_screen_text": "第二周：消失",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机合租群截图“谁喝了我的酸奶？”无人回复。",
+          "line": "",
+          "on_screen_text": "无人认领",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "室友画外音：“我喝的，我以为公用的。”主角：“……”",
+          "line": "",
+          "on_screen_text": "理直气壮",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：室友放下一排酸奶，贴便签“赔你的，顺便道个歉”。",
+          "line": "主角愣住。",
+          "on_screen_text": "赔了一排",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角在便签背面写“下次想喝跟我说，别偷偷拿”，贴回冰箱。",
+          "line": "",
+          "on_screen_text": "合租和解",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "冰箱上多了一张公共便签“公共区：想喝可以拿，记得补货”。",
+          "line": "",
+          "on_screen_text": "冰箱条约",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "32-38s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角对镜头笑。",
+          "line": "",
+          "on_screen_text": "你合租时遇到过什么“冰箱刺客”？",
+          "props": "",
+          "duration_sec": 7,
+          "notes": "38-45s"
+        }
+      ],
+      "notes": "类型：吐槽、反转、温情。拍摄/剪辑要点：冰箱、酸奶、便签；室友用画外音，不需要真人出镜；可以一人分饰“室友声音”；重点拍冰箱门的便签变化。"
+    },
+    {
+      "topic_title": "下班回到出租屋，我的“第二班”开始了",
+      "topic_content_type": "其他",
+      "topic_tags": [
+        "打工人",
+        "独居",
+        "出租屋",
+        "下班日常"
+      ],
+      "title": "下班回到出租屋，我的“第二班”开始了",
+      "status": "草稿",
+      "duration_sec": 50,
+      "cover_text": "6点下班 / 8点上岗",
+      "caption": "6点下班，8点第二班开始：回消息、做饭、洗衣服。你下班后的“第二班”都在忙什么？",
+      "hashtags": [
+        "#打工人",
+        "#独居",
+        "#出租屋",
+        "#下班日常"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "手机时间18:00，主角走出公司/校门。",
+          "line": "旁白：“6点，下班打卡。”",
+          "on_screen_text": "以为下班了",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "回到出租屋开门，手机工作群又响。",
+          "line": "旁白：“8点，第二班开始：回消息、做饭、洗衣服。”",
+          "on_screen_text": "第二班：出租屋",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角一边煮面一边回消息，屏幕“在吗？”主角：“在。”",
+          "line": "",
+          "on_screen_text": "随时在线",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "吃面、洗碗、晾衣服，快剪。",
+          "line": "",
+          "on_screen_text": "家务副本",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "躺床上，刷到朋友聚会照片，点了个赞。",
+          "line": "",
+          "on_screen_text": "别人的夜生活",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "妈妈消息“吃饭了吗？”主角打字“吃了，挺好的”，镜头扫过泡面碗。",
+          "line": "",
+          "on_screen_text": "善意的回答",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角放下手机，给自己倒热水，打开一部电影。",
+          "line": "旁白：“但一个人的出租屋，也可以有一点点自己的夜生活。”",
+          "on_screen_text": "",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角窝在床上笑。",
+          "line": "",
+          "on_screen_text": "你下班后的“第二班”都在忙什么？",
+          "props": "",
+          "duration_sec": 10,
+          "notes": "40-50s"
+        }
+      ],
+      "notes": "类型：共鸣、温情。拍摄/剪辑要点：公司门口/出租屋；手机时间、聊天截图；煮面、晾衣服用快剪；旁白后期录；不需要其他演员。"
+    },
+    {
+      "topic_title": "回家第一天我妈说我瘦了，第三天说我胖了，第七天让我走",
+      "topic_content_type": "其他",
+      "topic_tags": [
+        "家庭日常",
+        "过年",
+        "回家",
+        "妈妈"
+      ],
+      "title": "回家第一天我妈说我瘦了，第三天说我胖了，第七天让我走",
+      "status": "草稿",
+      "duration_sec": 50,
+      "cover_text": "回家第1天 / 第7天",
+      "caption": "回家第一天我妈说我瘦了，第七天让我走，可行李箱却比回来时重了十斤。你回家第几天被嫌弃？",
+      "hashtags": [
+        "#家庭日常",
+        "#过年",
+        "#回家",
+        "#妈妈"
+      ],
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "",
+          "shot_size": "",
+          "visual": "家门口，主角进门，妈妈画外音“瘦了瘦了”。",
+          "line": "",
+          "on_screen_text": "回家第1天",
+          "props": "",
+          "duration_sec": 3,
+          "notes": "0-3s【钩子】"
+        },
+        {
+          "seq": 2,
+          "scene": "",
+          "shot_size": "",
+          "visual": "桌上全是菜，主角大口吃。",
+          "line": "",
+          "on_screen_text": "第2天：多吃点",
+          "props": "",
+          "duration_sec": 5,
+          "notes": "3-8s"
+        },
+        {
+          "seq": 3,
+          "scene": "",
+          "shot_size": "",
+          "visual": "主角睡到中午，妈妈画外音“天天就知道睡”。",
+          "line": "",
+          "on_screen_text": "第3天：嫌弃开始",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "8-14s"
+        },
+        {
+          "seq": 4,
+          "scene": "",
+          "shot_size": "",
+          "visual": "妈妈画外音“你快递买了多少？”“地也不拖”，快剪。",
+          "line": "",
+          "on_screen_text": "第5天：火山爆发",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "14-20s"
+        },
+        {
+          "seq": 5,
+          "scene": "",
+          "shot_size": "",
+          "visual": "妈妈画外音“你什么时候走？”主角愣住。",
+          "line": "",
+          "on_screen_text": "第7天：逐客令",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "20-26s"
+        },
+        {
+          "seq": 6,
+          "scene": "",
+          "shot_size": "",
+          "visual": "反转：主角收拾行李，打开箱子，里面被塞满特产、零食、妈妈做的菜。",
+          "line": "",
+          "on_screen_text": "嘴上赶你走",
+          "props": "",
+          "duration_sec": 6,
+          "notes": "26-32s"
+        },
+        {
+          "seq": 7,
+          "scene": "",
+          "shot_size": "",
+          "visual": "妈妈：“到了发消息。”主角：“知道了。”",
+          "line": "",
+          "on_screen_text": "她只是不太会说",
+          "props": "",
+          "duration_sec": 8,
+          "notes": "32-40s"
+        },
+        {
+          "seq": 8,
+          "scene": "",
+          "shot_size": "",
+          "visual": "车上，主角看着箱子。",
+          "line": "旁白：“回家七天，我妈嫌弃我七天，但我的行李箱比回来时重了十斤。”",
+          "on_screen_text": "你回家第几天被嫌弃？",
+          "props": "",
+          "duration_sec": 10,
+          "notes": "40-50s"
+        }
+      ],
+      "notes": "类型：家庭、搞笑、温情。拍摄/剪辑要点：门口、饭桌、卧室、行李箱；妈妈台词用画外音，不需要真人出镜；用“第1天/第3天/第7天”字幕卡节奏；结尾箱子特写。"
+    }
+  ]
+}

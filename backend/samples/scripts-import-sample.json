@@ -1,0 +1,1856 @@
+{
+  "schema_version": 1,
+  "scripts": [
+    {
+      "topic_title": "期末周图书馆vlog",
+      "title": "期末周图书馆vlog：凌晨六点的图书馆",
+      "status": "草稿",
+      "duration_sec": 30,
+      "cover_text": "凌晨六点的图书馆｜真实记录",
+      "caption": "第1条脚本：凌晨六点的图书馆。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "轻快钢琴",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过凌晨六点的图书馆的烦恼？",
+          "on_screen_text": "凌晨六点的图书馆",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 10,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 1 条，覆盖状态：草稿",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园",
+        "期末",
+        "学习"
+      ]
+    },
+    {
+      "topic_title": "期末周图书馆vlog",
+      "title": "期末周图书馆vlog：占座攻略",
+      "status": "待拍",
+      "duration_sec": 37,
+      "cover_text": "占座攻略｜真实记录",
+      "caption": "第2条脚本：占座攻略。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "Lo-fi 午后",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过占座攻略的烦恼？",
+          "on_screen_text": "占座攻略",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 12,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 2 条，覆盖状态：待拍"
+    },
+    {
+      "topic_title": "期末周图书馆vlog",
+      "title": "期末周图书馆vlog：背书搭子",
+      "status": "待剪",
+      "duration_sec": 44,
+      "cover_text": "背书搭子｜真实记录",
+      "caption": "第3条脚本：背书搭子。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过背书搭子的烦恼？",
+          "on_screen_text": "背书搭子",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 14,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 3 条，覆盖状态：待剪"
+    },
+    {
+      "topic_title": "期末周图书馆vlog",
+      "title": "期末周图书馆vlog：闭馆前的十分钟",
+      "status": "待发布",
+      "duration_sec": 51,
+      "cover_text": "闭馆前的十分钟｜真实记录",
+      "caption": "第4条脚本：闭馆前的十分钟。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "治愈吉他",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过闭馆前的十分钟的烦恼？",
+          "on_screen_text": "闭馆前的十分钟",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 17,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 4 条，覆盖状态：待发布"
+    },
+    {
+      "topic_title": "期末周图书馆vlog",
+      "title": "期末周图书馆vlog：期末周复盘",
+      "status": "已发布",
+      "duration_sec": 58,
+      "cover_text": "期末周复盘｜真实记录",
+      "caption": "第5条脚本：期末周复盘。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "校园民谣",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过期末周复盘的烦恼？",
+          "on_screen_text": "期末周复盘",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 19,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 5 条，覆盖状态：已发布"
+    },
+    {
+      "topic_title": "大学食堂隐藏吃法",
+      "title": "大学食堂隐藏吃法：十块钱吃撑",
+      "status": "归档",
+      "duration_sec": 65,
+      "cover_text": "十块钱吃撑｜真实记录",
+      "caption": "第6条脚本：十块钱吃撑。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过十块钱吃撑的烦恼？",
+          "on_screen_text": "十块钱吃撑",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 21,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 6 条，覆盖状态：归档",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园",
+        "美食"
+      ]
+    },
+    {
+      "topic_title": "大学食堂隐藏吃法",
+      "title": "大学食堂隐藏吃法：隐藏窗口",
+      "status": "草稿",
+      "duration_sec": 72,
+      "cover_text": "隐藏窗口｜真实记录",
+      "caption": "第7条脚本：隐藏窗口。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "轻快钢琴",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过隐藏窗口的烦恼？",
+          "on_screen_text": "隐藏窗口",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 24,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 7 条，覆盖状态：草稿"
+    },
+    {
+      "topic_title": "大学食堂隐藏吃法",
+      "title": "大学食堂隐藏吃法：阿姨手不抖秘籍",
+      "status": "待拍",
+      "duration_sec": 79,
+      "cover_text": "阿姨手不抖秘籍｜真实记录",
+      "caption": "第8条脚本：阿姨手不抖秘籍。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "Lo-fi 午后",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过阿姨手不抖秘籍的烦恼？",
+          "on_screen_text": "阿姨手不抖秘籍",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 26,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 8 条，覆盖状态：待拍"
+    },
+    {
+      "topic_title": "大学食堂隐藏吃法",
+      "title": "大学食堂隐藏吃法：食堂新品测评",
+      "status": "待剪",
+      "duration_sec": 86,
+      "cover_text": "食堂新品测评｜真实记录",
+      "caption": "第9条脚本：食堂新品测评。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过食堂新品测评的烦恼？",
+          "on_screen_text": "食堂新品测评",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 28,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 9 条，覆盖状态：待剪"
+    },
+    {
+      "topic_title": "宿舍改造计划",
+      "title": "宿舍改造计划：四人间改造",
+      "status": "待发布",
+      "duration_sec": 33,
+      "cover_text": "四人间改造｜真实记录",
+      "caption": "第10条脚本：四人间改造。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#宿舍"
+      ],
+      "bgm": "治愈吉他",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过四人间改造的烦恼？",
+          "on_screen_text": "四人间改造",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 11,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 10 条，覆盖状态：待发布",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "宿舍",
+        "收纳"
+      ]
+    },
+    {
+      "topic_title": "宿舍改造计划",
+      "title": "宿舍改造计划：桌面收纳",
+      "status": "已发布",
+      "duration_sec": 40,
+      "cover_text": "桌面收纳｜真实记录",
+      "caption": "第11条脚本：桌面收纳。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#宿舍"
+      ],
+      "bgm": "校园民谣",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过桌面收纳的烦恼？",
+          "on_screen_text": "桌面收纳",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 13,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 11 条，覆盖状态：已发布"
+    },
+    {
+      "topic_title": "宿舍改造计划",
+      "title": "宿舍改造计划：床边神器",
+      "status": "归档",
+      "duration_sec": 47,
+      "cover_text": "床边神器｜真实记录",
+      "caption": "第12条脚本：床边神器。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#宿舍"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过床边神器的烦恼？",
+          "on_screen_text": "床边神器",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 15,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 12 条，覆盖状态：归档"
+    },
+    {
+      "topic_title": "宿舍改造计划",
+      "title": "宿舍改造计划：宿舍小冰箱",
+      "status": "草稿",
+      "duration_sec": 54,
+      "cover_text": "宿舍小冰箱｜真实记录",
+      "caption": "第13条脚本：宿舍小冰箱。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#宿舍"
+      ],
+      "bgm": "轻快钢琴",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过宿舍小冰箱的烦恼？",
+          "on_screen_text": "宿舍小冰箱",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 18,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 13 条，覆盖状态：草稿"
+    },
+    {
+      "topic_title": "异地恋周末见面",
+      "title": "异地恋周末见面：高铁站见面",
+      "status": "待拍",
+      "duration_sec": 61,
+      "cover_text": "高铁站见面｜真实记录",
+      "caption": "第14条脚本：高铁站见面。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "Lo-fi 午后",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过高铁站见面的烦恼？",
+          "on_screen_text": "高铁站见面",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 20,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 14 条，覆盖状态：待拍",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣",
+        "异地恋"
+      ]
+    },
+    {
+      "topic_title": "异地恋周末见面",
+      "title": "异地恋周末见面：周末两天一夜",
+      "status": "待剪",
+      "duration_sec": 68,
+      "cover_text": "周末两天一夜｜真实记录",
+      "caption": "第15条脚本：周末两天一夜。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过周末两天一夜的烦恼？",
+          "on_screen_text": "周末两天一夜",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 22,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 15 条，覆盖状态：待剪"
+    },
+    {
+      "topic_title": "异地恋周末见面",
+      "title": "异地恋周末见面：异地恋通话日常",
+      "status": "待发布",
+      "duration_sec": 75,
+      "cover_text": "异地恋通话日常｜真实记录",
+      "caption": "第16条脚本：异地恋通话日常。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "治愈吉他",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过异地恋通话日常的烦恼？",
+          "on_screen_text": "异地恋通话日常",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 25,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 16 条，覆盖状态：待发布"
+    },
+    {
+      "topic_title": "异地恋周末见面",
+      "title": "异地恋周末见面：见面倒计时",
+      "status": "已发布",
+      "duration_sec": 82,
+      "cover_text": "见面倒计时｜真实记录",
+      "caption": "第17条脚本：见面倒计时。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "校园民谣",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过见面倒计时的烦恼？",
+          "on_screen_text": "见面倒计时",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 27,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 17 条，覆盖状态：已发布"
+    },
+    {
+      "topic_title": "一起做晚饭",
+      "title": "一起做晚饭：番茄牛腩",
+      "status": "归档",
+      "duration_sec": 89,
+      "cover_text": "番茄牛腩｜真实记录",
+      "caption": "第18条脚本：番茄牛腩。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过番茄牛腩的烦恼？",
+          "on_screen_text": "番茄牛腩",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 29,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 18 条，覆盖状态：归档",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣",
+        "做饭"
+      ]
+    },
+    {
+      "topic_title": "一起做晚饭",
+      "title": "一起做晚饭：新手也能做的三菜一汤",
+      "status": "草稿",
+      "duration_sec": 36,
+      "cover_text": "新手也能做的三菜一汤｜真实记录",
+      "caption": "第19条脚本：新手也能做的三菜一汤。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "轻快钢琴",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过新手也能做的三菜一汤的烦恼？",
+          "on_screen_text": "新手也能做的三菜一汤",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 12,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 19 条，覆盖状态：草稿"
+    },
+    {
+      "topic_title": "一起做晚饭",
+      "title": "一起做晚饭：一起逛菜市场",
+      "status": "待拍",
+      "duration_sec": 43,
+      "cover_text": "一起逛菜市场｜真实记录",
+      "caption": "第20条脚本：一起逛菜市场。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "Lo-fi 午后",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过一起逛菜市场的烦恼？",
+          "on_screen_text": "一起逛菜市场",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 14,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 20 条，覆盖状态：待拍"
+    },
+    {
+      "topic_title": "一起做晚饭",
+      "title": "一起做晚饭：饭后洗碗分工",
+      "status": "待剪",
+      "duration_sec": 50,
+      "cover_text": "饭后洗碗分工｜真实记录",
+      "caption": "第21条脚本：饭后洗碗分工。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过饭后洗碗分工的烦恼？",
+          "on_screen_text": "饭后洗碗分工",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 16,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 21 条，覆盖状态：待剪"
+    },
+    {
+      "topic_title": "纪念日惊喜",
+      "title": "纪念日惊喜：一周年惊喜",
+      "status": "待发布",
+      "duration_sec": 57,
+      "cover_text": "一周年惊喜｜真实记录",
+      "caption": "第22条脚本：一周年惊喜。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "治愈吉他",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过一周年惊喜的烦恼？",
+          "on_screen_text": "一周年惊喜",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 19,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 22 条，覆盖状态：待发布",
+      "topic_content_type": "情侣日常",
+      "topic_tags": [
+        "情侣",
+        "纪念日"
+      ]
+    },
+    {
+      "topic_title": "纪念日惊喜",
+      "title": "纪念日惊喜：手写情书",
+      "status": "已发布",
+      "duration_sec": 64,
+      "cover_text": "手写情书｜真实记录",
+      "caption": "第23条脚本：手写情书。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": "校园民谣",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过手写情书的烦恼？",
+          "on_screen_text": "手写情书",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 21,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 23 条，覆盖状态：已发布"
+    },
+    {
+      "topic_title": "纪念日惊喜",
+      "title": "纪念日惊喜：自制纪念册",
+      "status": "归档",
+      "duration_sec": 71,
+      "cover_text": "自制纪念册｜真实记录",
+      "caption": "第24条脚本：自制纪念册。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#情侣日常",
+        "#情侣"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过自制纪念册的烦恼？",
+          "on_screen_text": "自制纪念册",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 23,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 24 条，覆盖状态：归档"
+    },
+    {
+      "topic_title": "低成本拍照技巧",
+      "title": "低成本拍照技巧：教室拍照姿势",
+      "status": "草稿",
+      "duration_sec": 78,
+      "cover_text": "教室拍照姿势｜真实记录",
+      "caption": "第25条脚本：教室拍照姿势。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#摄影"
+      ],
+      "bgm": "轻快钢琴",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过教室拍照姿势的烦恼？",
+          "on_screen_text": "教室拍照姿势",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 26,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 25 条，覆盖状态：草稿",
+      "topic_content_type": "其他",
+      "topic_tags": [
+        "摄影",
+        "教程"
+      ]
+    },
+    {
+      "topic_title": "低成本拍照技巧",
+      "title": "低成本拍照技巧：手机人像参数",
+      "status": "待拍",
+      "duration_sec": 85,
+      "cover_text": "手机人像参数｜真实记录",
+      "caption": "第26条脚本：手机人像参数。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#摄影"
+      ],
+      "bgm": "Lo-fi 午后",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过手机人像参数的烦恼？",
+          "on_screen_text": "手机人像参数",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 28,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 26 条，覆盖状态：待拍"
+    },
+    {
+      "topic_title": "低成本拍照技巧",
+      "title": "低成本拍照技巧：宿舍氛围感",
+      "status": "待剪",
+      "duration_sec": 32,
+      "cover_text": "宿舍氛围感｜真实记录",
+      "caption": "第27条脚本：宿舍氛围感。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#摄影"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过宿舍氛围感的烦恼？",
+          "on_screen_text": "宿舍氛围感",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 10,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 27 条，覆盖状态：待剪"
+    },
+    {
+      "topic_title": "低成本拍照技巧",
+      "title": "低成本拍照技巧：图解构图",
+      "status": "待发布",
+      "duration_sec": 39,
+      "cover_text": "图解构图｜真实记录",
+      "caption": "第28条脚本：图解构图。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#摄影"
+      ],
+      "bgm": "治愈吉他",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过图解构图的烦恼？",
+          "on_screen_text": "图解构图",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 13,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 28 条，覆盖状态：待发布"
+    },
+    {
+      "topic_title": "通勤包里有什么",
+      "title": "通勤包里有什么：学生党通勤包",
+      "status": "已发布",
+      "duration_sec": 46,
+      "cover_text": "学生党通勤包｜真实记录",
+      "caption": "第29条脚本：学生党通勤包。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#好物"
+      ],
+      "bgm": "校园民谣",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过学生党通勤包的烦恼？",
+          "on_screen_text": "学生党通勤包",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 15,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 29 条，覆盖状态：已发布",
+      "topic_content_type": "其他",
+      "topic_tags": [
+        "好物",
+        "通勤"
+      ]
+    },
+    {
+      "topic_title": "通勤包里有什么",
+      "title": "通勤包里有什么：包里必备五件",
+      "status": "归档",
+      "duration_sec": 53,
+      "cover_text": "包里必备五件｜真实记录",
+      "caption": "第30条脚本：包里必备五件。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#好物"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过包里必备五件的烦恼？",
+          "on_screen_text": "包里必备五件",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 17,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 30 条，覆盖状态：归档"
+    },
+    {
+      "topic_title": "通勤包里有什么",
+      "title": "通勤包里有什么：极简出门",
+      "status": "草稿",
+      "duration_sec": 60,
+      "cover_text": "极简出门｜真实记录",
+      "caption": "第31条脚本：极简出门。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#好物"
+      ],
+      "bgm": "轻快钢琴",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过极简出门的烦恼？",
+          "on_screen_text": "极简出门",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 20,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 31 条，覆盖状态：草稿"
+    },
+    {
+      "topic_title": "通勤包里有什么",
+      "title": "通勤包里有什么：雨天装备",
+      "status": "待拍",
+      "duration_sec": 67,
+      "cover_text": "雨天装备｜真实记录",
+      "caption": "第32条脚本：雨天装备。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#好物"
+      ],
+      "bgm": "Lo-fi 午后",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过雨天装备的烦恼？",
+          "on_screen_text": "雨天装备",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 22,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 32 条，覆盖状态：待拍"
+    },
+    {
+      "topic_title": "独居生活碎片",
+      "title": "独居生活碎片：周末独居vlog",
+      "status": "待剪",
+      "duration_sec": 74,
+      "cover_text": "周末独居vlog｜真实记录",
+      "caption": "第33条脚本：周末独居vlog。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#生活"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过周末独居vlog的烦恼？",
+          "on_screen_text": "周末独居vlog",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 24,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 33 条，覆盖状态：待剪",
+      "topic_content_type": "其他",
+      "topic_tags": [
+        "生活",
+        "独居"
+      ]
+    },
+    {
+      "topic_title": "独居生活碎片",
+      "title": "独居生活碎片：一人食晚餐",
+      "status": "待发布",
+      "duration_sec": 81,
+      "cover_text": "一人食晚餐｜真实记录",
+      "caption": "第34条脚本：一人食晚餐。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#其他",
+        "#生活"
+      ],
+      "bgm": "治愈吉他",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过一人食晚餐的烦恼？",
+          "on_screen_text": "一人食晚餐",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 27,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 34 条，覆盖状态：待发布"
+    },
+    {
+      "topic_title": "早八人自救指南",
+      "title": "早八人自救指南：早八前十分钟",
+      "status": "已发布",
+      "duration_sec": 88,
+      "cover_text": "早八前十分钟｜真实记录",
+      "caption": "第35条脚本：早八前十分钟。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": "校园民谣",
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过早八前十分钟的烦恼？",
+          "on_screen_text": "早八前十分钟",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 29,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 35 条，覆盖状态：已发布",
+      "topic_content_type": "校园日常",
+      "topic_tags": [
+        "校园",
+        "早八"
+      ]
+    },
+    {
+      "topic_title": "早八人自救指南",
+      "title": "早八人自救指南：早八续命咖啡",
+      "status": "归档",
+      "duration_sec": 35,
+      "cover_text": "早八续命咖啡｜真实记录",
+      "caption": "第36条脚本：早八续命咖啡。把日常拍成有记忆点的故事，欢迎在评论区分享你的版本。",
+      "hashtags": [
+        "#日常记录",
+        "#校园日常",
+        "#校园"
+      ],
+      "bgm": null,
+      "shot_list": [
+        {
+          "seq": 1,
+          "scene": "开场",
+          "shot_size": "近景",
+          "visual": "主角面向镜头说出开场钩子，画面明亮干净",
+          "line": "你是否也遇到过早八续命咖啡的烦恼？",
+          "on_screen_text": "早八续命咖啡",
+          "props": "手机、书本",
+          "duration_sec": 5,
+          "notes": "第一秒抓注意力"
+        },
+        {
+          "seq": 2,
+          "scene": "过程记录",
+          "shot_size": "中景",
+          "visual": "跟拍主要过程，穿插特写镜头",
+          "line": "一步一步来，其实没有那么难。",
+          "on_screen_text": "实操步骤",
+          "props": "日常道具",
+          "duration_sec": 11,
+          "notes": "保持节奏轻快"
+        },
+        {
+          "seq": 3,
+          "scene": "结尾互动",
+          "shot_size": "全景",
+          "visual": "展示最终成果，主角向镜头挥手",
+          "line": "你更喜欢哪种做法？评论区告诉我。",
+          "on_screen_text": "欢迎点赞收藏",
+          "props": "",
+          "duration_sec": 4,
+          "notes": "引导互动"
+        }
+      ],
+      "notes": "批量导入样例第 36 条，覆盖状态：归档"
+    }
+  ]
+}
